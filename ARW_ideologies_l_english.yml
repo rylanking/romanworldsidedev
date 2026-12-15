@@ -57,9 +57,9 @@ absolutism_desc: "An absolute monarchy is a form of government where a single ru
 
 FACTION_NAME_MONARCHISM_1: "The $LEADER_COUNTRY_ADJ$ Alliance"
 
-ordenstaat: "Ordenstaat"
-ordenstaat_noun: "Ordenstaat"
-ordenstaat_desc: "Ordenstaat Regime"
+ordenstaat: "Nationalism"
+ordenstaat_noun: "Nationalism"
+ordenstaat_desc: "Nationist Regime"
 
 teutonic: "Teutonism"
 teutonic_desc: "Teutonism, the state creed of the Teutonic Empire, is a militant ultra-nationalist ideology forged in the crucible of centuries of struggle against Rome. Rooted in the medieval order of knights, it elevates the nation into a sacred brotherhood — a holy 'Ordensstaat' — sworn to be the 'Shield of Europe' against the 'corrupt Roman world.' The Teutons see themselves as God’s chosen crusaders, heirs to a divine mission to shatter Rome, dethrone its pretender emperors, and raise their black cross over the world. Its doctrines fuse religious zeal, racial chauvinism, and total obedience to the Hochmeister, promising unity and glory through conquest. To its followers, Teutonism is not merely politics, but a holy war."
