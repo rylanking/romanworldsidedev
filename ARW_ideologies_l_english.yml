@@ -1,0 +1,118 @@
+﻿l_english:
+
+romanitasautocracy: "Romanitas Autocracy"
+romanitasautocracy_noun: "Roman Autocractic"
+romanitasautocracy_desc: "Roman Autocratic Regime"
+
+aristocracy: "Roman Hellenistic Aristocracy"
+aristocracy_desc: "Roman Hellenistic Aristocracy is a sophisticated synthesis of ancient Roman authority and Hellenistic statecraft, emphasizing a balance between imperial power and aristocratic oversight. Rooted in the traditions of Byzantium, it upholds divine legitimacy while promoting a sprawling, bureaucratic administration. This system prizes culture, learning, and diplomacy, seeking to maintain Rome’s eastern legacy through both governance and the careful orchestration of military might."
+
+autocratia: "Latin Roman Autocratia"
+autocratia_desc: "The Latin Roman Autocratia embodies the enduring might of Western Rome, where the central authority wields unquestioned power grounded in tradition and martial prestige. Firmly rooted in Latin Roman customs, this system emphasizes strong leadership, territorial expansion, and the disciplined enforcement of law. It is designed to project Roman influence outward while suppressing internal dissent, maintaining stability through a combination of authority, military strength, and adherence to classical Roman ideals."
+
+neoromanism: "Neo Romanism"
+neoromanism_desc: "Neo-Romanism is a modern reinterpretation of Roman ideals, formed in the Legion States after independence from Western Roman authority. Blending revolutionary spirit with reverence for Rome’s historic governance, it emphasizes civic militarism, national unification, and industrial modernization. Neo-Romanism champions the expansion of the state through both diplomacy and decisive action, seeking to resurrect the grandeur of Rome in a contemporary, Americanised context while preserving its philosophical and cultural legacy."
+
+FACTION_NAME_ROMANITASAUTOCRACY_1: "The $LEADER_COUNTRY_ADJ$ Alliance"
+
+russiandem: "Democracy"
+russiandem_noun: "Democratic"
+russiandem_desc: "Socialist Democratic Regime"
+
+socdem: "Social Democracy"
+socdem_desc: "Social democracy is a social, economic, and political philosophy within socialism that supports political and economic democracy and a gradualist, reformist, and democratic approach toward achieving social equality. All other democratic forms of governments, such as liberal and conservative stem from the Russian Revolution.\n--------------------------\n§YSocial Democracy§!"
+
+demsoc: "Democratic Socialism"
+demsoc_desc: "TESTING"
+
+liberaldem: "Liberal Democracy"
+liberaldem_desc: "Liberal Democracy is a representative system shaped by the Russian Revolution, where the old autocracy fell and a new era of popular governance began. It upholds individual liberty, political pluralism, and equality under the law. Free and fair elections, constitutional protections, and limits on state power safeguard the rights of citizens from authoritarian rule. Inspired by Russia’s democratic revolution, nations across the world adopted these principles, creating a global order where personal freedoms and civic participation serve as the foundation of government.\n--------------------------\n§YLiberalism§!"
+
+conservativedem: "Conservative Democracy"
+conservativedem_desc: "Conservative Democracy, or simply Conservatism, emphasises responsible governance rooted in tradition, cultural heritage, and national identity. While embracing the democratic achievements pioneered by revolutionary Russia, conservative democrats argue for gradual reform and prioritising social stability over radical change. They uphold values such as family, religious institutions, national unity, property rights, and the rule of law. In both Russian and Roman worlds, these principles aim to preserve the moral and historical foundations of society while still honoring the democratic rights earned through the struggle against autocracy.\n--------------------------\n§YConservatism§!"
+
+ldsdem: "Democratic Theocracy"
+ldsdem_desc: "A theocracy with local democracy."
+
+provs: "Provisional Socialist Republic"
+provs_desc: "Established under the oversight of the Russian Federative Socialist Republic, provisional socialist republics serves as both a buffer and an experiment in socialist governance. While its institutions are officially 'temporary,' in practice they are closely monitored and directed by Russian officials and military administrators. Its proclaimed independence is more symbolic than real, with its political course firmly tied to Moscow."
+
+FACTION_NAME_RUSSIANDEM_1: "The $LEADER_COUNTRY_ADJ$ Alliance"
+
+monarchism: "Monarchism"
+monarchism_noun: "Monarchist"
+monarchism_desc: "Monarchist Regime"
+
+legitmonarchism: "Legitimist Monarchism"
+legitmonarchism_desc: "Legitimist Monarchism is the ideology of dynastic continuity and rightful inheritance, upheld above all in New Spain. Rooted in loyalty to the exiled Spanish Crown, it frames Mexico not as a successor, but as the true heir to the Spanish Empire. Legitimist Monarchism calls for the restoration of Iberia under its lawful monarch, placing tradition and divine right above republicanism or pretender thrones."
+
+mandateofheaven: "Mandate of Heaven"
+mandateofheaven_desc: "The Mandate of Heaven is the divine principle that grants legitimacy to rule, bestowed upon the Emperor as the Son of Heaven. Unlike absolute divine right, this mandate is conditional—prosperity, justice, and order prove Heaven’s favor, while famine, corruption, and unrest signal its withdrawal. Under the Ming Dynasty, the Mandate intertwines Confucian harmony, dynastic continuity, and bureaucratic governance, binding ruler and subject in a sacred covenant. To follow the Emperor is to uphold the cosmic order; to resist him is to challenge Heaven itself."
+
+constitmonarch: "Constitutional Monarchy"
+constitmonarch_desc: "A constitutional monarchy is a system of government where a monarch, such as a king or queen, serves as the head of state, but their powers are limited by a constitution and the advice of an elected government. While the monarch represents the nation symbolically, their actual political authority is constrained by law and custom, with power residing in democratically elected officials who govern the country."
+
+absolutism: "Absolute Monarchy"
+absolutism_desc: "An absolute monarchy is a form of government where a single ruler, the monarch, holds unlimited and unrestrained power over the state, with no checks or balances from constitutions, legislatures, or other governmental bodies. In this system, the monarch is the sole source of political authority and can make decisions and laws without requiring approval from other parts of the government."
+
+FACTION_NAME_MONARCHISM_1: "The $LEADER_COUNTRY_ADJ$ Alliance"
+
+ordenstaat: "Ordenstaat"
+ordenstaat_noun: "Ordenstaat"
+ordenstaat_desc: "Ordenstaat Regime"
+
+teutonic: "Teutonism"
+teutonic_desc: "Teutonism, the state creed of the Teutonic Empire, is a militant ultra-nationalist ideology forged in the crucible of centuries of struggle against Rome. Rooted in the medieval order of knights, it elevates the nation into a sacred brotherhood — a holy 'Ordensstaat' — sworn to be the 'Shield of Europe' against the 'corrupt Roman world.' The Teutons see themselves as God’s chosen crusaders, heirs to a divine mission to shatter Rome, dethrone its pretender emperors, and raise their black cross over the world. Its doctrines fuse religious zeal, racial chauvinism, and total obedience to the Hochmeister, promising unity and glory through conquest. To its followers, Teutonism is not merely politics, but a holy war."
+
+democratic_jingoism:0 "Democratic Jingoism"
+democratic_jingoism_desc:0 "Blending radical militarism with an elected mandate, Democratic Jingoism is a form of authoritarian democracy which seeks to see a state transformed into a war machine but by the will of the people as opposed to a military dictator." #placeholder description
+
+FACTION_NAME_ORDENSTAAT_1: "The $LEADER_COUNTRY_ADJ$ Imperium"
+
+paternalism: "Paternalism"
+paternalism_noun: "Paternal"
+paternalism_desc: "Paternal Regime"
+
+FACTION_NAME_PATERNALISM_1: "The $LEADER_COUNTRY_ADJ$ Union"
+
+corppat: "Corporate Paternalism"
+corppat_desc: "Neither a sovereign state nor a true colony, the Concession Cities exist under the control of an international mandate composed of foreign generals, governors, and corporate syndicates. Rule is paternalistic, justified as 'protection' of trade and order, yet fundamentally driven by profit. This unique structure blends paternal authority with corporate governance, creating an international zone where sovereignty is sacrificed to multinational interests.\n--------------------------\n§YCorporate Paternalism§!"
+
+patautocrat: "Paternal Autocracy"
+patautocrat_desc: "A paternal autocracy is a system built upon order, traditon, and authority. The state is seen as a guiding hand, where rulers govern as guardians of the nation rather than servants of the people. Individual freedom is heavily limited, but in exchange the people are promised stability, unity, and the preseveration of established values. Loyalty to the state and obedience to its leaders are upheld as virtues, ensuring continuity in times of uncertainity.\n--------------------------\n§YPaternal Autocracy§!"
+
+theocracy: "Theocracy"
+theocracy_noun: "Theocratic"
+theocracy_desc: "Theocratic Regime"
+
+FACTION_NAME_THEOCRACY_1: "The $LEADER_COUNTRY_ADJ$ Coalition"
+
+islamictheocracy: "Islamic Theocracy"
+islamictheocracy_desc: "An Islamic theocracy is a form of government where religious law, derived from Islamic principles and teachings, forms the basis of the state's legal system and political authority. In this system, religious leaders or scholars hold significant power, exercising influence over governmental processes and claiming divine guidance or acting as God's representatives on Earth. The goal is to establish a system of government that reflects and enforces Islamic values and laws, often through a council of religious figures who vet candidates or influence policy.\n--------------------------\n§YIslamic Theocracy§!"
+
+gen_theo:0 "Theocracy" #generic placeholder
+gen_theo_desc:0 "TODO - PLACEHOLDER"
+
+ldstheocracy: "Mormon Theocracy"
+ldstheocracy_desc: "A Mormon, or Latter-day-saint theocracy is an archaic form of government wherein the LDS church rules supreme. Such a regime will naturally be replaced by a modern form of theocracy."
+
+radicalsocialism: "Radical Socialism"
+radicalsocialism_noun: "Radical Socialist"
+radicalsocialism_desc: "Radical Socialist Regime"
+
+FACTION_NAME_RADICALSOCIALISM_1: "The $LEADER_COUNTRY_ADJ$ Internationale"
+
+minsheng: "Minsheng"
+minsheng_desc: "The people’s livelihood is the foundation of the Republic. Under the guidance of Wang Jingwei, Minsheng seeks to unify the fractured south, redistribute wealth, and empower peasants and workers alike. Rooted in Sun Yat-Sen’s vision of the three principles of the people, it prioritises land reform, state-led industry, and public welfare, while resisting the encroachment of imperialist powers and rival dynastic authorities. The movement is uncompromising, revolutionary, and pragmatic—aiming to rebuild China from the ground up, ensuring that sovereignty, equality, and the welfare of the people are inseparable pillars of governance.\n--------------------------\n§YMinsheng Socialism§!"
+
+gen_rad_soc:0 "Radical Socialism"
+gen_rad_soc_desc:0 "TODO - PLACEHOLDER"
+
+ldscom: "Latter Day Saint Communism"
+ldscom_desc: "The Latter day saints have long practiced the law of consecration, communism is a natural extension of this"
+
+cum_anarchy: "Cumanic Anarchism"
+cum_anarchy_desc: "A radical ideology without a state."
+
+communism: "Communism"
+communism_desc: "§R'Communism is the doctrine of the conditions of the liberation of the proletariat.' - Frederick Engels.§!\n\nCommunism is an interesting ideology, to say the least. But what exactly is communism? Descended and encompasses all groups from the thought of Marx and Engels, end goals include the establishment of a classless, stateless, humane and human society based on common ownership of the means of production and free distribution thereof according to one's needs. Its adherents are firm believers in the concept of class struggle, and aim to overthrow the bourgeoisie to establish a dictatorship of the proletariat - a society and government where the working class and the state are synonymous.\n\nWhile some movements believe in electoralism, most strains of communism are fiercely revolutionary, and tirelessly advocate for the coming of said revolution through 'praxis', or direct action. In this regard, they consciously emulate Lenin and reject the prospect of reform and compromise. Of course, critics abound from all sides; from people claiming that human nature is inherently individualistic and selfish, to socialists decrying the means employed to bring about the proletarian dictatorship, communism has no shortage of detractors. And yet, 'Reds' of all stripes fight on, for they know that once the workers of the world unite, they have nothing to lose but their chains.\n--------------------------\n§YCommunism§!"
