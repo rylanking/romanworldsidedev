@@ -1,10 +1,18 @@
 ﻿l_english:
  JFZ.1.t: "The Death of the Prince"
- JFZ.1.desc: "Tokyo [GetDateText]. Tokugawa Iesato, the man who has presided over Japan's of long years of restraint, is dead. For more than three decades, the settlement imposed after the First Concession War has shaped the destiny of the nation. Under his stewardship, Japan endured restricted industrial development, military limitations, and the humiliating obligations of the Treaty of Nagasaki. Now, with the Prince gone, the political order he maintained stands in uncertainty. His son, Tokugawa Iemasa, inherits the leadership of the Tokugawa family, but the future of Japan remains unsettled. Traditionalists, national restorationists and constitutional reformers all await the decisions that will determine the country's fate..."
+ JFZ.1.desc: "Tokugawa Iesato, the man who has presided over Japan's of long years of restraint, is dead. For more than three decades, the settlement imposed after the First Concession War has shaped the destiny of the nation. Under his stewardship, Japan endured restricted industrial development, military limitations, and the humiliating obligations of the Treaty of Nagasaki. Now, with the Prince gone, the political order he maintained stands in uncertainty. His son, Tokugawa Iemasa, inherits the leadership of the Tokugawa family, but the future of Japan remains unsettled. Traditionalists, national restorationists and constitutional reformers all await the decisions that will determine the country's fate..."
  JFZ.1.a: "Japan enters an uncertain age..."
 
- JFZ.2.t: "The Future of Japan"
+ JFZ.2.t: "February 26 incident."
  JFZ.2.desc: "Tokyo remains gripped by uncertainty following the death of Tokugawa Iesato. His son, Tokugawa Iemasa, has assumed temporary leadership, yet his position remains far from secure. The old order, established after Japan's defeat in the First Concession War, has preserved a fragile peace at the cost of national ambition. Now, three competing visions have emerged. The traditionalists demand continuity, the national restorationists call for a rebirth of Japanese power, and the constitutional reformers seek to reshape the government. The decision will determine the direction of Japan's uncertain future."
  JFZ.2.a: "Preserve the Tokugawa Settlement"
- JFZ.2.b: "Begin a National Restoration"
+ JFZ.2.b: "We shall fulfil Meiji's wish."
  JFZ.2.c: "Reform the Government"
+
+JAP_showa_restoration: "Japanese shogunate"                          
+JAP_showa_restoration_DEF: "Araki's shogunate"
+JAP_showa_restoration_ADJ: "Japan"
+
+JFZ_TOK: "The Second Tokugawa shogunate"                          
+JFZ_TOK_DEF: "Tokugawa shogunate"
+JFZ_TOK_ADJ: "Japan"
