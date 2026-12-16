@@ -9,10 +9,14 @@
  JFZ.2.b: "We shall fulfil Meiji's wish."
  JFZ.2.c: "Reform the Government"
 
-JAP_showa_restoration: "Japanese shogunate"                          
-JAP_showa_restoration_DEF: "Araki's shogunate"
-JAP_showa_restoration_ADJ: "Japan"
+JAP_SHO: "National Reclamation Shogunate of Japan"                          
+JAP_SHO_DEF: "Araki's shogunate"
+JAP_SHO_ADJ: "Japan"
 
 JFZ_TOK: "The Second Tokugawa shogunate"                          
 JFZ_TOK_DEF: "Tokugawa shogunate"
 JFZ_TOK_ADJ: "Japan"
+
+EZO: "Republic of Ezo"                          
+EZO_DEF: "Ezo Island Government"
+EZO_ADJ: "Ezogashima"
