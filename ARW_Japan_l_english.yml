@@ -13,10 +13,12 @@ JAP_SHO:0 "National Reclamation Shogunate of Japan"
 JAP_SHO_DEF:0 "Araki's shogunate"
 JAP_SHO_ADJ:0 "Japan"
 
-JFZ_TOK:0 "The Second Tokugawa shogunate"                          
-JFZ_TOK_DEF:0 "Tokugawa shogunate"
+ EZO:0 "Republic of Ezo"
+ EZO_DEF:0 "Republic of Ezo"
+ EZO_ADJ:0 "Ezogashima"
+ 
+JFZ_TOK:0 "National Reclamation Shogunate of Japan"                          
+JFZ_TOK_DEF:0 "Japanese shogunate"
 JFZ_TOK_ADJ:0 "Japan"
 
-EZO:0 "Republic of Ezo"                          
-EZO_DEF:0 "Ezo Island Government"
-EZO_ADJ:0 "Ezogashima"
+EZO_Tokugawa_Yoshichika_desc:0 "Once a member of the Tokugawa nobility, Yoshichika was stripped of his family title in 1904 after collaborating with the Imperial Russian Army to establish Ezo as a Russian-protected state. Condemned as a traitor in Japan, he became one of the most controversial figures in Ezo's history. Following the collapse of the Russian Empire in 1917, Ezo secured its independence, leaving Yoshichika's legacy caught between collaboration and liberation. By 1936, he is known simply as Yoshichika—a disgraced aristocrat whose role in Ezo's founding continues to divide the republic. To some, he is the man who helped free Ezo from Tokyo's grasp; to others, he is a reminder that their independence was born under a foreign empire's shadow."
