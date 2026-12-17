@@ -22,3 +22,24 @@ JFZ_TOK_DEF:0 "Japanese shogunate"
 JFZ_TOK_ADJ:0 "Japan"
 
 Yoshichika_DESC:0 "Once a member of the Tokugawa nobility, Yoshichika was stripped of his family title in 1904 after collaborating with the Imperial Russian Army to establish Ezo as a Russian-protected state. Condemned as a traitor in Japan, he became one of the most controversial figures in Ezo's history. Following the collapse of the Russian Empire in 1917, Ezo secured its independence, leaving Yoshichika's legacy caught between collaboration and liberation. By 1936, he is known simply as Yoshichika—a disgraced aristocrat whose role in Ezo's founding continues to divide the republic. To some, he is the man who helped free Ezo from Tokyo's grasp; to others, he is a reminder that their independence was born under a foreign empire's shadow."
+
+ JFZ_reclaim_glory_category:0 "Reclaim Our Former Glory"
+ JFZ_reclaim_glory_category_desc:0 "Japan was once a great power. The fractured lands, the foreign-held concessions and the breakaway republic in the north are a stain on that legacy. It is time to restore the nation!"
+
+ JFZ_proclaim_restoration:0 "Proclaim the Restoration"
+
+ JFZ_rebuild_imperial_army:0 "Rebuild the Imperial Army"
+ JFZ_rebuild_imperial_army_desc:0 "Call up veterans, reopen the academies and forge a force worthy of the restoration."
+
+ JFZ_declare_war_on_JCC:0 "Reclaim the Concession Cities"
+ JFZ_declare_war_on_JCC_desc:0 "The Japanese Concession Cities cling to their autonomy. They will be brought back under the one true banner by force."
+
+ JFZ_declare_war_on_EZO:0 "Crush the Republic of Ezo"
+ JFZ_declare_war_on_EZO_desc:0 "The Republic of Ezo defies our rule in the north, its rebellion will end in the snows of Hokkaido."
+
+ JFZ_glory_reclaimed:0 "Japanese Glory Reclaimed"
+ JFZ_glory_reclaimed_desc:0 "Even with the mainlands now under our control it's time we expand."
+
+ JFZ_army_rebuilt_tt:0 "The Imperial Army has been rebuilt"
+ JFZ_rivals_gone_tt:0 "The Japanese Concession Cities and the Republic of Ezo no longer exist"
+
