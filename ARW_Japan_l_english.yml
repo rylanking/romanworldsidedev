@@ -28,11 +28,11 @@ Yoshichika_DESC:0 "Once a member of the Tokugawa nobility, Yoshichika was stripp
 
  JFZ_proclaim_restoration:0 "Proclaim the Restoration"
 
- JFZ_rebuild_imperial_army:0 "Rebuild the Imperial Army"
+ JFZ_rebuild_imperial_army:0 "Prepare the Imperial Army"
  JFZ_rebuild_imperial_army_desc:0 "Call up veterans, reopen the academies and forge a force worthy of the restoration."
 
  JFZ_declare_war_on_JCC:0 "Reclaim the Concession Cities @JCC"
- JFZ_declare_war_on_JCC_desc:0 "The Japanese Concession Cities cling to their autonomy. They will be brought back under the one true banner by force."
+ JFZ_declare_war_on_JCC_desc:0 "With the great power fighting each other this maybe the only time we have to retake the Concession Cities."
 
  JFZ_declare_war_on_EZO:0 "Crush the Republic of EZO @EZO"
  JFZ_declare_war_on_EZO_desc:0 "The Republic of Ezo defies our rule in the north, its rebellion will end in the snows of Hokkaido."
@@ -42,5 +42,5 @@ Yoshichika_DESC:0 "Once a member of the Tokugawa nobility, Yoshichika was stripp
 
  JFZ_army_rebuilt_tt:0 "The Imperial Army has been rebuilt"
  JFZ_rivals_gone_tt:0 "The Japanese Concession Cities and the Republic of Ezo no longer exist"
- JFZ_germany_started_ww_tt:0 "Germany has completed the §YCrush the Eagle§! focus and started the World War"
+ JFZ_germany_started_ww_tt:0 "Germany has completed the §YCrush the Eagle§! focus and started the Bellum Magnum."
 
