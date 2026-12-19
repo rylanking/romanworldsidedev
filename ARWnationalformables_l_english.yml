@@ -5,3 +5,12 @@ restore_russian_empire:0 "Restore The Russian Empire"
 ISB_EMPIRE:0 "Russian Empire"                          
 ISB_EMPIRE_DEF:0 "Imperial Russia"
 ISB_EMPIRE_ADJ:0 "Russia"
+
+ ISB_own_all_russian_states_tt:0 "Own §Yall Russian core states§!"
+ MUG_own_all_indian_states_tt:0 "Own §Yall Indian core states§!"
+
+restore_india:0 "Proclaim a United India"
+
+MUG_UNITED:0 "Indian Union"                          
+MUG_UNITED_DEF:0 "Union Of India"
+MUG_UNITED_ADJ:0 "India"
