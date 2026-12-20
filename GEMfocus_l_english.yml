@@ -291,3 +291,12 @@ GEM_centralisedproduction:0 "Centralised Production"
 GEM_increasecapacity:0 "Increase Capacity"
 GEM_armamentpriority:0 "Armament Priority"
 GEM_totaler_krieg:0 "Totaler Krieg"
+
+GEM_chinese_question:0 "The Chinese Question"
+GEM_chinese_question_desc:0 "With China at war again we must choose a side."
+
+GEM_allythepannonians:0 "Ally the Pannonians"
+GEM_allythepannonians_desc:0 "The peoples of Pannonia can become valuable allies in the struggle against Rome."
+
+GEM_liberatepannonia:0 "Liberate Pannonia"
+GEM_liberatepannonia_desc:0 "The lands of Pannonia must be freed from Roman influence and brought into our sphere."
