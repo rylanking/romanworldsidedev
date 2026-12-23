@@ -304,6 +304,10 @@ GEM_liberatepannonia_desc:0 "The lands of Pannonia must be freed from Roman infl
 GEM_berlin_ruthenian_accord:0 "Berliner-Ruthenisches Abkommen"
 GEM_berlin_ruthenian_accord_desc:0 "A formal diplomatic agreement between the two governments."
 
-teuton.9204.t:0 "The White Ruthenian Agreement"
+teuton.9204.t:0 "The Red Ruthenian Agreement"
 teuton.9204.desc:0 "German diplomats have approached our government with a proposal to join the Mitteleuropa system and align our future with Germany's continental order."
 teuton.9204.a:0 "Accept German Cooperation"
+
+teuton.9205.t:0 "Ruthenia appected"
+teuton.9205.desc:0 "Our diplomats have came back with great news with red Ruthenia now in our alliance we are one step closer to Constantinople - Wilhelm II."
+teuton.9205.a:0 "Our Hand to Ruthenia is done"
