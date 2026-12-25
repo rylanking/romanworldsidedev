@@ -3,8 +3,8 @@
  JFZ.1.desc:0 "Tokugawa Iesato, the man who has presided over Japan's of long years of restraint, is dead. For more than three decades, the settlement imposed after the First Concession War has shaped the destiny of the nation. Under his stewardship, Japan endured restricted industrial development, military limitations, and the humiliating obligations of the Treaty of Nagasaki. Now, with the Prince gone, the political order he maintained stands in uncertainty. His son, Tokugawa Iemasa, inherits the leadership of the Tokugawa family, but the future of Japan remains unsettled. Traditionalists, national restorationists and constitutional reformers all await the decisions that will determine the country's fate..."
  JFZ.1.a:0 "Japan enters an uncertain age..."
 
- JFZ.2.t:0 "February 26 incident."
- JFZ.2.desc:0 "Tokyo remains gripped by uncertainty following the death of Tokugawa Iesato. His son, Tokugawa Iemasa, has assumed temporary leadership, yet his position remains far from secure. The old order, established after Japan's defeat in the First Concession War, has preserved a fragile peace at the cost of national ambition. Now, three competing visions have emerged. The traditionalists demand continuity, the national restorationists call for a rebirth of Japanese power, and the constitutional reformers seek to reshape the government. The decision will determine the direction of Japan's uncertain future."
+ JFZ.2.t:0 "The February 26 Incident"
+ JFZ.2.desc:0 "Gunfire broke the silence of a snowbound Tokyo before dawn. Columns of young officers and their soldiers have stormed government offices, sealed off the streets around the Diet and cut the capital's lines of command. Coming in the wake of Tokugawa Iesato's death, the uprising has struck while his son, Tokugawa Iemasa, holds only a fragile grip on temporary leadership.\n\nThe old order, born of Japan's defeat in the First Concession War, bought peace at the price of national ambition. Now it is under siege. The traditionalists rally to defend continuity, the national restorationists hail the rebels as heralds of a reborn Japan, and the constitutional reformers insist that only a new form of government can end the crisis.\n\nThe barricades are up and the nation is waiting. Whoever prevails in the coming hours will decide the fate of Japan."
  JFZ.2.a:0 "Preserve the Tokugawa Settlement"
  JFZ.2.b:0 "We shall fulfil Meiji's wish."
  JFZ.2.c:0 "Reform the Government"
@@ -17,9 +17,12 @@ JAP_SHO_ADJ:0 "Japan"
  EZO_DEF:0 "Republic of Ezo"
  EZO_ADJ:0 "Ezogashima"
  
-JFZ_TOK:0 "National Reclamation Shogunate of Japan"                          
-JFZ_TOK_DEF:0 "Japanese shogunate"
-JFZ_TOK_ADJ:0 "Japan"
+ JFZ_TOK_ordenstaat:0 "National Reclamation Shogunate of Japan"
+ JFZ_TOK_ordenstaat_DEF:0 "the National Reclamation Shogunate of Japan"
+ JFZ_TOK_ordenstaat_ADJ:0 "Japanese"
+ JFZ_TOK:0 "National Reclamation Shogunate of Japan"
+ JFZ_TOK_DEF:0 "the National Reclamation Shogunate of Japan"
+ JFZ_TOK_ADJ:0 "Japanese"
 
 Yoshichika_DESC:0 "Once a member of the Tokugawa nobility, Yoshichika was stripped of his family title in 1904 after collaborating with the Imperial Russian Army to establish Ezo as a Russian-protected state. Condemned as a traitor in Japan, he became one of the most controversial figures in Ezo's history. Following the collapse of the Russian Empire in 1917, Ezo secured its independence, leaving Yoshichika's legacy caught between collaboration and liberation. By 1936, he is known simply as Yoshichika—a disgraced aristocrat whose role in Ezo's founding continues to divide the republic. To some, he is the man who helped free Ezo from Tokyo's grasp; to others, he is a reminder that their independence was born under a foreign empire's shadow."
 
