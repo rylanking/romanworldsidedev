@@ -1,0 +1,278 @@
+﻿l_english:
+### Parties
+
+### National Focuses
+CRP_the_two_year_plan:0 "The Two Year Plan"
+CRP_the_two_year_plan_desc:0 "The §YTwo Year Plan§!, heralded by §YWang Jinwei§!, aims to completely transform the §YRepublic§! into something that is worthy of challenging the §YMing Dynasty§! to the north. \nOnward! To a brighter future!"
+CRP_resolve_the_peasants_movement:0 "Directive 18"
+CRP_resolve_the_peasants_movement_desc:0 "Modernization of The §YRepublic Industry§! is essential, you are to immediately begin restoring the country and redistributing wealth from the §Ycentral cities§!. \n\nThough we may have our differences, I put my complete §Ytrust§! and my complete §Yfaith§! in your ability. Do not let me down."
+CRP_redistribution_of_centralized_wealth:0 "Redistribution of Centralized Wealth"
+CRP_redistribution_of_centralized_wealth_desc:0 "For long, §Ywealth§! has been centralized in the §Ycities§!, this is a §Rproblem§! that engulfs the §YRepublic§!, something that we intend to fix, now and §Yforevermore.§!"
+CRP_formation_of_the_pingxiang_coal_mines:0 "Formation of The Pingxiang Coal Mines"
+CRP_formation_of_the_pingxiang_coal_mines_desc:0 "The §YPingxiang Coal Mines§! is both run-down and completely inoperable, abandoned since the §YFirst Republican War§! it has since become a hive of §Rscum§! and §Rvillainy§!, it is time to start it up again."
+CRP_bail_out_the_shenxin_textile_company:0 "Bail Out The Shenxin Textile Company"
+CRP_bail_out_the_shenxin_textile_company_desc:0 "Although §YChina§! may not be known for her textiles, it is still imperative that we produce some, to curtail the national need for §Ymore§!. \n\nOne of our main producers, the §YShenxin Textile Company§!, is going into §Rbankruptcy§!, and we will fix that."
+CRP_forward_with_industralization:0 "Forward With Industralization"
+CRP_forward_with_industralization_desc:0 ""
+CRP_the_industrial_age:0 "The Industrial Age"
+CRP_the_industrial_age_desc:0 ""
+CRP_trust_of_the_people:0 "The Trust of The People"
+CRP_trust_of_the_people_desc:0 ""
+CRP_trust_of_the_companies:0 "The Trust of The Companies"
+CRP_trust_of_the_companies_desc:0 ""
+CRP_completion_of_the_two_year_plan:0 "Completion of The Two Year Plan"
+CRP_completion_of_the_two_year_plan_desc:0 "It has been done! The §YTwo Year Plan§! is §Gcomplete§!! The §YRepublican Industry§! is overflowing with materials, and with this, comes the beginning of a new chapter in history. \n\nWe may finally face the §Ymenace§! in the north, without §Yworry§! and without §Ystarving§!."
+CRP_rework_the_infrastructure_system:0 "Rework The Infrastructure System"
+CRP_rework_the_infrastructure_system_desc:0 ""
+CRP_destruction_of_the_rural_militia:0 "Destruction of The Rural Militia"
+CRP_destruction_of_the_rural_militia_desc:0 ""
+CRP_destruction_of_the_peasants_movement:0 "Finalization of Directive 18"
+CRP_destruction_of_the_peasants_movement_desc:0 ""
+
+
+### Events
+
+CRP.2.t: "Great Purge of The Generals"
+CRP.2.desc: "" #TODO: Event LOC
+CRP.2.a: ""
+
+CRP.3.t: "Great Purge of The Admiralty"
+CRP.3.desc: "" #TODO: Event LOC
+CRP.3.a: ""
+
+CRP.4.t: "Great Purge of Air Force Command"
+CRP.4.desc: "" #TODO: Event LOC
+CRP.4.a: ""
+
+CRP.5.t: "Minor Purge of The Army Junior Officers"
+CRP.5.desc: "" #TODO: Event LOC
+CRP.5.a: ""
+
+CRP.6.t: "Minor Purge of The Naval Junior Officers"
+CRP.6.desc: "" #TODO: Event LOC
+CRP.6.a: ""
+
+CRP.7.t: "Minor Purge of The Airforce Junior Officers"
+CRP.7.desc: "" #TODO: Event LOC
+CRP.7.a: ""
+
+CRP.8.t: "Purge of The Army Officers"
+CRP.8.desc: "" #TODO: Event LOC
+CRP.8.a: ""
+
+CRP.9.t: "Purge of The Naval Officers"
+CRP.9.desc: "" #TODO: Event LOC
+CRP.9.a: ""
+
+CRP.10.t: "Purge of The Air Force Officers"
+CRP.10.desc: "" #TODO: Event LOC
+CRP.10.a: ""
+
+CRP.11.t: "The Historic Choice"
+CRP.11.desc: "Whilist yes, there are many factions arguing for war with the Ming, the same can be said for the rest of the factions, and whilist more argue for war, there are still some that may argue for peace. \n\nThis can either end in our defeat, our victory, or our unification, there is no other way, other then blood, dishonour, diplomacy. \n\nThe empire, long divided, must unite; long united, must divide."
+CRP.11.a: "The Path to The Second Republican War"
+CRP.11.b: "..Peace?"
+
+CRP.12.t: "Corrupt Division Exposed"
+CRP.12.desc: "" #TODO: Event LOC
+CRP.12.a: ""
+CRP.12.b: ""
+
+CRP.13.t: "Military Corruption Sting Operation"
+CRP.13.desc: "" #TODO: Event LOC
+CRP.13.a: ""
+
+CRP.14.t: "Bribery Ring Exposed"
+CRP.14.desc: "" #TODO: Event LOC
+CRP.14.a: ""
+CRP.14.b: ""
+
+CRP.15.t: "Increasing Corruption in The Officer Corps"
+CRP.15.desc: "" #TODO: Event LOC
+CRP.15.a: ""
+
+CRP.16.t: "Drug Escort Revealed"
+CRP.16.desc: "" #TODO: Event LOC
+CRP.16.a: ""
+
+CRP.17.t: "Destruction of Corruption"
+CRP.17.desc: "" #TODO: Event LOC
+CRP.17.a: ""
+
+CRP.18.t: "Launching An Espionage Operation"
+CRP.18.desc: "For years, we have not had a single lead into the drug rings, but perhaps we shall have it today. Our agents have been hard at work attempting to infiltrate their organization and find out where their supplier comes from, but of course we must be careful.\n\nOur current Minister of Intelligence has confirmed reports of a massive operation underway, we must destroy their cargo and imprison their members. It is of critical importance that we pull this off.\n\nYour job is to decide how much funding should go into this operation to bust the drug rings, I pray you make the right choice.\n\n§RNOTICE: SEVERE CONSEQUENCES WILL HAPPEN IF YOU DIVERT MORE FUNDING AND ARE BUSTED!§!" #TODO: Event LOC
+CRP.18.a: "Dedicate our entire agency, at once!"
+CRP.18.b: "Push Median funding into this endeavour, but do not go too far."
+CRP.18.c: "Our resources are needed elsewhere, divert only what is necessary."
+
+CRP.19.t: "Resolving The Drug Supply"
+CRP.19.desc: "" #TODO: Event LOC
+CRP.19.a: ""
+CRP.19.b: ""
+CRP.19.c: ""
+
+CRP.20.t: "Directive 18"
+CRP.20.desc: "Directive 18: \n\n" #TODO: Event LOC
+CRP.20.a: ""
+
+CRP.21.t: "Directive 18: Success"
+CRP.21.desc: "" #TODO: Event LOC
+CRP.21.a: ""
+
+CRP.22.t: "Directive 18: Failed"
+CRP.22.desc: "" #TODO: Event LOC
+CRP.22.a: ""
+
+CRP.23.t: "State of The NRA"
+CRP.23.desc: "" #TODO: Event LOC
+CRP.23.a: "Let's get to work!"
+
+CRP.24.t: "Busted Operation"
+CRP.24.desc: "" #TODO: Event LOC
+CRP.24.a: "Failure! Again!"
+
+CRP.25.t: "Successful Operation: Full Funding"
+CRP.25.desc: ""
+CRP.25.a: "Onwards!"
+
+CRP.26.t: "Successful Operation: Median Funding"
+CRP.26.desc: ""
+CRP.26.a: "Perhaps we should go for the big guns next.."
+
+CRP.27.t: "Successful Operation: Small Funding"
+CRP.27.desc: ""
+CRP.27.a: "A Pyrrhic Victory"
+
+CRP.1.t: "A Roman World"
+CRP.1.desc: "Greetings! We are honoured that you decided to play this mod, it is in our best interest to not let you down, however there are certain things in this mod that may happen and that we are still uncertain of. \n\n1. This mod is still in active development, with most of the team being exhausted bringing you the 1.17 compatibility patch, it is still new and we are still testing errors. \n2. We do not endorse any ideology, political party, or character in this mod, this mod was not made to show any political views at all. \n\nThank you for playing this mod!"
+CRP.1.a: "Thanks ARW Team!"
+
+### Ideas
+rural_militias_1: "Rural Militias"
+rural_militias_1_desc: ""
+rural_militias_2: "Rural Militias"
+rural_militias_2_desc: ""
+rural_militias_3: "Rural Militias"
+rural_militias_3_desc: ""
+directive_18_complete: "Directive 18: Success"
+directive_18_complete_desc: ""
+directive_18_fail: "Directive 18: Failed"
+directive_18_fail_desc: ""
+directive_18: "Directive 18"
+directive_18_desc: ""
+the_two_year_plan: "The Two Year Plan"
+the_two_year_plan_desc: "The Two Year Plan is the revitalization of the Republican Industry, the revitalization of the Republican Country-side and the revitalization of the Republican Economy, Executive Chairman Wang Jinwei has taken up this mantle in these dark times, the spearhead of the Republican Industry shall happen now, to destroy the northern menance and reclaim China for ourselves."
+military_affairs_commission_4: "Military Affairs Commission"
+military_affairs_commission_4_desc: "The Military Affairs Commission, or MAC for short, dominates the military as the prime enforcer of corruption, unfortunately, though, it itself is rife with corruption and inequality, younger officers can never progress, and powerful families often buy their way in. \n\nThis appalling system of corruption must be eradicated, if we are to survive the menance of the north."
+military_affairs_commission_3: "Military Affairs Commission"
+military_affairs_commission_3_desc: "The Military Affairs Commission, or MAC for short, dominates the military as the prime enforcer of corruption, unfortunately, though, it itself is rife with corruption and inequality, younger officers can never progress, and powerful families often buy their way in. \n\nThis appalling system of corruption must be eradicated, if we are to survive the menance of the north."
+military_affairs_commission_2: "Military Affairs Commission"
+military_affairs_commission_2_desc: "The Military Affairs Commission, or MAC for short, dominates the military as the prime enforcer of corruption, unfortunately, though, it itself is rife with corruption and inequality, younger officers can never progress, and powerful families often buy their way in. \n\nThis appalling system of corruption must be eradicated, if we are to survive the menance of the north."
+military_affairs_commission_1: "Military Affairs Commission"
+military_affairs_commission_1_desc: "The Military Affairs Commission, or MAC for short, dominates the military as the prime enforcer of corruption, unfortunately, though, it itself is rife with corruption and inequality, younger officers can never progress, and powerful families often buy their way in. \n\nThis appalling system of corruption must be eradicated, if we are to survive the menance of the north."
+ties_to_the_teutons: "Ties to The Teutons"
+ties_to_the_teutons_desc: "Our friends, the Teutons have emerged into our society, having power and influence in our government, we must thread lightly if we are to continue surviving as a nation. \n\nAlthough they may be the reason the Ming have not invaded us yet, it has come with great cost."
+
+### Custom Effect Tooltips
+activates_principle_of_minsheng_decisions_tt: "Activates £GFX_decision_icon_small §YPrinciple of Minsheng§! Decisions"
+subtract_5_from_affairs_corruption_tt: "Decreases£GFX_SOV_paranoia_text_icon §GCorruption§! by §Y5%§!"
+subtract_8_from_affairs_corruption_tt: "Decreases£GFX_SOV_paranoia_text_icon §GCorruption§! by §Y8%§!"
+subtract_15_from_affairs_corruption_tt: "Decreases£GFX_SOV_paranoia_text_icon §GCorruption§! by §Y15%§!"
+subtract_unknown_from_affairs_corruption_tt: "Decreases£GFX_SOV_paranoia_text_icon §GCorruption§! by Outcome of The §YEspionage Operation§!"
+subtract_10_from_affairs_corruption_tt: "Decreases£GFX_SOV_paranoia_text_icon §GCorruption§! by §Y10%§!"
+50_army_xp: "§G50§! £GFX_army_experience"
+50_army_xp_blocked: "§R50§! £GFX_army_experience"
+50_army_xp_tooltip: "It costs 50 §YArmy Experience§! to take this decision."
+25_cp: "§G25§! £GFX_command_power"
+25_cp_blocked: "§R25§! £GFX_command_power"
+25_cp_tooltip: "It costs 25 §YCommand Power§! to take this decision."
+activates_two_year_plan_decisions_tt: "Activates £GFX_decision_icon_small §YTwo Year Plan§! Decisions\n\n§8Do note: The effects of the focuses in this branch will change according to your level of restoration!§!"
+completely_restored_the_country_tt: "Restoration has been fully §Ycompleted§!"
+completes_the_five_year_plan: "The §YTwo Year Plan§! is completed"
+fails_the_five_year_plan:  "The §YTwo Year Plan§! has failed"
+two_year_plan_locations_completed_one: "Restores §Y1§! £GFX_industry_texticon "
+two_year_plan_locations_completed_two: "Restores §Y2§! £GFX_industry_texticon "
+the_second_republican_war_trigger_tt: "Has chosen the §YSecond Republican War§!"
+reconciliation_with_the_ming_dynasty_trigger_tt: "Has chosen §YReconciliation With The Ming Dynasty§!"
+restored_7_locations_tt: "Restoration is at §Y7§!"
+completes_directive_18_tt: "Completes §YDirective 18§!"
+directive_18_fails_tt: "Fails §YDirective 18§!"
+the_two_year_plan_is_complete_tt: "The §YTwo Year Plan§! has §Ytimed out§!"
+has_three_locations_completed_tt: "Restoration is at §Y3§! £GFX_industry_texticon "
+completes_one_two_year_plan_locations: "Restores £GFX_industry_texticon §Y1§!"
+has_annhiliated_corruption_in_crp_tt: "§YCorruption§! is less than §Y25§!"
+add_15_to_affairs_corruption_tt: "Increases£GFX_SOV_paranoia_text_icon §RCorruption§! by §Y10%§!"
+has_inspected_the_military_affairs_commission_tt: "The Inspection of The §YMilitary Affairs Commission§! has been §Ycompleted§!"
+completes_the_inspection_tt: "§GSucceeds§! with The Inspection of the §YMilitary Affairs Commision§!"
+fails_the_inspection_tt: "§RFails§! The Inspection of The §YMilitary Affairs Commission§!"
+activates_inspection_of_the_military_affairs_commission_decision_tt: "Activates £GFX_decision_icon_small §YInspection of The Military Affairs Commission§! Missions"
+activates_directive_18_decision_tt: "§YUnlocks £GFX_decision_icon_small Directive 18 Missions§!"
+adds_1_corruption_gain_tt: "Adds §Y1§! £GFX_SOV_paranoia_text_iconCorruption Gain"
+adds_5_crp_preparations: "§GAdds 5 Republican Preparations§!\n"
+
+### Flags
+
+### Custom GUI
+
+### Decisions/Decision Categories
+CRP_principle_of_minsheng: "Principle of Minsheng"
+CRP_principle_of_minsheng_desc: "The Principle of Minsheng, proposed by Wang Jinwei, it is a more radical interpretation of the three principles of the people, we shall uphold this principle, lest our nation fall into peril."
+CRP_keep_the_minsheng_principle_alive: "Keep The Minsheng Principle Alive"
+CRP_keep_the_minsheng_principle_alive_desc: ""
+CRP_upholding_the_principle_of_minsheng: "Upholding The Principle of Minsheng"
+CRP_military_affairs_commission: "The Military Affairs Commission"
+CRP_military_affairs_commission_desc: "Our Military High Command is rife with instability, rife with corruption and full of bigots who cannot adapt, it is a crisis that will imperil our ability to wage war, and we will need to eliminate elements of corruption through underhanded tactics. \n\nOnce corruption reaches §G25§!, minor corruption events occur, once it reaches §Y50§!, normal corruption events may occur, however, once it reaches §R75§!, great purge events will occur. \n\nCorruption: §Y[?military_affairs_commission_corruption]§!£GFX_SOV_paranoia_text_icon%\nCorruption Growth: §Y[?military_affairs_commission_corruption_growth]§!£GFX_SOV_paranoia_text_icon"
+CRP_work_with_the_people: "Work With The People"
+CRP_work_with_the_people_desc: ""
+CRP_perform_an_espionage_operation: "Launch an Espionage Operation"
+CRP_perform_an_espionage_operation_desc: ""
+CRP_inspect_rogue_elements_in_the_army: "Inspect Rogue Elements in The Army"
+CRP_purge_the_officer_corps: "Resolve The Drug Supply"
+CRP_purge_the_officer_corps_desc: ""
+CRP_the_two_year_plan_cat: "The Two Year Plan"
+CRP_the_two_year_plan_cat_desc: "There are many elements of the country still §Rundeveloped§!, and wealth is so centralized you could drive just 10 kilometres into the country side and see §Rpoverty§!, §Rderelict§! roads and rats eating §Rbodies§!, it is an appalling system of §Rexpolitation§!, that we shall intend to fix. \n\nThere are four levels to the §Ytwo year plan§!, going from §Y0-5§!, §Y5-10§!, §Y10-15§! and §Y15-17§!, each will unlock a new level of the §Ytwo year plan.§! \n\nRestoration of the Country: §Y[?two_year_plan_locations_completed]§!/§Y17§! £GFX_industry_texticon\n"
+CRP_two_year_plan_timer: "The Two Year Plan"
+CRP_introduction_of_the_yunnan_mining_company: "Introduction of The Yunnan Mining Company"
+CRP_introduction_of_the_yunnan_mining_company_desc: ""
+CRP_fund_the_changsha_arms_factories: "Fund The Changsha Arms Factories"
+CRP_fund_the_changsha_arms_factories_desc: ""
+CRP_build_up_the_hong_kong_economic_capital: "Build-up The Xiang Gang Economic Capital"
+CRP_build_up_the_hong_kong_economic_capital_desc: ""
+CRP_start_up_the_oil_plantations_in_east_tibet: "Start-up The Oil Factories in East Tibet"
+CRP_start_up_the_oil_plantations_in_east_tibet_desc: ""
+CRP_provisional_funding_of_the_nanning_tungsten_factories: "Provisional Funding of The Nanning Tungsten Factories"
+CRP_provisional_funding_of_the_nanning_tungsten_factories_desc: ""
+CRP_expansion_of_the_guangzhou_railway_netowrk: "Expansion of The Guangzhou Railway Network"
+CRP_expansion_of_the_guangzhou_railway_netowrk_desc: ""
+CRP_directive_18_dec: "Directive 18"
+CRP_directive_18_dec_desc: "Directive 18: \n\nShould The Republican Industry be in peril, the Executive Chairman may force all industries to work together, and in peril, be able to call upon and nationalize all assets, private or state, thus forming the backbone and foundation of Directive 18, to be able to revitalize the national industry, to call upon the working class and to urgently mass industralize."
+CRP_the_second_republican_war_cat: "The Second Republican War"
+CRP_the_second_republican_war_cat_desc: "The Second Republican War, originally thought to be myth, has come to fruition, in the past few months, Ming forces have escalcated, including launching border wars and attacking outposts, while we may not offically be at war, we are extremely close to total war. \n\nRepublican Preparations: §Y[?crp_preparations]§! \nMing Preparation: §Y[?ming_preparations]§!"
+
+### Characters
+CRP_wang_jingwei: "Wang Jinwei"
+CRP_soong_tse_vung: "Soong Tse-vung"
+CRP_hu_hanmin: "Hu Hanmin"
+CRP_bai_chongxi: "Bai Chongxi"
+CRP_kung_hsiang_hsi: "Kung Hsiang-hsi"
+CRP_feng_yuxiang: "Feng Yuxiang"
+
+### Character Traits
+CRP_one_leader_one_nation: "One Leader, One Nation"
+CRP_minister_of_defense: "Minister of Defense"
+CRP_minister_of_transport: "Minister of Transportation"
+CRP_minister_of_finance: "Minister of Finance"
+CRP_minister_of_industry: "Minister of Industry"
+CRP_chief_of_the_military_affairs_commission: "Chief of The Military Affairs Commission"
+
+### Others
+autocracy_drift: "autocracy Drift"
+modifier_production_cost_industrial_complex_factor: "Base Cost of Civilian Factory"
+CRP_the_two_year_plan_shortcut: "The Two Year Plan"
+CRP_thousand_year_plan_shortcut: "The Thousand Year Plan"
+CRP_wang_jinweis_leadership: "Wang Jinwei's Leadership"
+partial_mobilization: "Partial Mobilisation"
+
+
+DECISION_COST_DESC:0 "It costs £pol_power $VAL|H0$ to take the decision"
+DECISION_COST_NOT_ENOUGH:0 "It costs £pol_power $VAL|HR0$ to take the decision"
