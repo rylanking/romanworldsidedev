@@ -47,3 +47,23 @@ Yoshichika_DESC:0 "Once a member of the Tokugawa nobility, Yoshichika was stripp
  JFZ_rivals_gone_tt:0 "The Japanese Concession Cities and the Republic of Ezo no longer exist"
  JFZ_germany_started_ww_tt:0 "Germany has completed the §YCrush the Eagle§! focus and started the Bellum Magnum."
 
+ JFZ.3.t: "The House of Peers Election"
+ JFZ.3.desc: "Following the death of Tokugawa Iesato, the House of Peers must elect a new president to preside over its proceedings. Four prominent figures have emerged as candidates, each representing a different vision for the future of Japan's aristocratic institutions. The outcome will determine the direction of the chamber during a period of mounting uncertainty."
+
+ JFZ.3.a: "Elect Konoe Fumimaro"
+ JFZ.3.b: "Elect Matsudaira Yorinaga"
+ JFZ.3.c: "Elect Tokugawa Kuniyuki"
+ JFZ.3.d: "Elect Makino Nobuaki"
+
+ JFZ_konoe_presidency: "Aristocratic Prestige"
+ JFZ_konoe_presidency_desc: "Konoe Fumimaro's leadership lends prestige to the House of Peers and strengthens confidence in the existing political establishment."
+
+ JFZ_matsudaira_presidency: "Experienced Parliamentary Leadership"
+ JFZ_matsudaira_presidency_desc: "Matsudaira Yorinaga's experience in the chamber improves its political coordination and institutional stability."
+
+ JFZ_tokugawa_presidency: "The Tokugawa Legacy"
+ JFZ_tokugawa_presidency_desc: "Tokugawa Kuniyuki's election reassures traditionalists and strengthens loyalty to the established order."
+
+ JFZ_makino_presidency: "Courtly Diplomacy"
+ JFZ_makino_presidency_desc: "Makino Nobuaki's experience in imperial affairs encourages measured diplomacy and long-term national development."
+
